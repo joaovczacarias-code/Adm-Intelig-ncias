@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz: Inteligências Múltiplas</title>
+  <style>
+    body {font-family: Arial, sans-serif; background: #0f1724; color: #fff; text-align: center; margin: 0; padding: 0;}
+    h1 {background: #1e2a45; padding: 20px; margin: 0;}
+    form {max-width: 800px; margin: 20px auto; text-align: left; background: #18263d; padding: 20px; border-radius: 10px;}
+    .question {margin-bottom: 15px;}
+    label {display: block; margin-bottom: 5px; font-weight: bold;}
+    .options {margin-left: 20px;}
+    button {background: #007bff; color: white; border: none; padding: 10px 20px; font-size: 16px; border-radius: 5px; cursor: pointer;}
+    button:hover {background: #0056b3;}
+    #resultado {margin-top: 20px; font-size: 18px;}
+  </style>
+</head>
+<body>
+  <h1>Quiz: Descubra Seu Tipo de Inteligência</h1>
+  <form id="quizForm">
+
+    <div class="question">
+      <label>1. Quando preciso aprender algo novo, eu prefiro:</label>
+      <div class="options">
+        <input type="radio" name="linguistica" value="5"> 📖 Ler e anotar o que entendi<br>
+        <input type="radio" name="linguistica" value="4"> 💬 Explicar pra alguém do meu jeito<br>
+        <input type="radio" name="linguistica" value="3"> ▶️ Assistir um vídeo rápido<br>
+        <input type="radio" name="linguistica" value="2"> 📝 Fazer um resumo visual<br>
+        <input type="radio" name="linguistica" value="1"> 👂 Só ouvir e tentar lembrar depois<br>
+      </div>
+    </div>
+
+    <div class="question">
+      <label>2. Eu me dou melhor quando:</label>
+      <div class="options">
+        <input type="radio" name="logico" value="5"> 🧩 Tenho que resolver um problema<br>
+        <input type="radio" name="logico" value="4"> ⚙️ Posso testar e ver o que funciona<br>
+        <input type="radio" name="logico" value="3"> 🧮 Sigo um passo a passo<br>
+        <input type="radio" name="logico" value="2"> 📚 Leio exemplos prontos<br>
+        <input type="radio" name="logico" value="1"> 👀 Vejo alguém fazendo primeiro<br>
+      </div>
+    </div>
+
+    <div class="question">
+      <label>3. No meu grupo de amigos, eu sou o que mais:</label>
+      <div class="options">
+        <input type="radio" name="interpessoal" value="5"> 🗣️ Escuta e entende todo mundo<br>
+        <input type="radio" name="interpessoal" value="4"> 🤝 Junta o pessoal pra agir<br>
+        <input type="radio" name="interpessoal" value="3"> 😄 Anima a galera<br>
+        <input type="radio" name="interpessoal" value="2"> 👋 Gosta de estar junto<br>
+        <input type="radio" name="interpessoal" value="1"> 😌 Fica mais de boa observando<br>
+      </div>
+    </div>
+
+    <div class="question">
+      <label>4. Quando tenho que decidir algo importante:</label>
+      <div class="options">
+        <input type="radio" name="intrapessoal" value="5"> 🤔 Penso no que realmente quero<br>
+        <input type="radio" name="intrapessoal" value="4"> ❤️ Analiso como me sinto antes<br>
+        <input type="radio" name="intrapessoal" value="3"> 💭 Peço opinião de alguém<br>
+        <input type="radio" name="intrapessoal" value="2"> ⚡ Decido no impulso<br>
+        <input type="radio" name="intrapessoal" value="1"> 🕒 Deixo o tempo resolver<br>
+      </div>
+    </div>
+
+    <div class="question">
+      <label>5. Quando escuto uma música:</label>
+      <div class="options">
+        <input type="radio" name="musical" value="5"> 🎵 Fico prestando atenção no ritmo<br>
+        <input type="radio" name="musical" value="4"> 🎶 Canto junto ou bato o pé<br>
+        <input type="radio" name="musical" value="3"> 🎧 Curto mais a letra<br>
+        <input type="radio" name="musical" value="2"> 🎤 Gosto do cantor<br>
+        <input type="radio" name="musical" value="1"> 😴 Só deixo tocando de fundo<br>
+      </div>
+    </div>
+
+    <div class="question">
+      <label>6. Eu curto mais quando:</label>
+      <div class="options">
+        <input type="radio" name="corporal" value="5"> 🕺 Posso me mexer, jogar ou dançar<br>
+        <input type="radio" name="corporal" value="4"> ✋ Faço algo com as mãos<br>
+        <input type="radio" name="corporal" value="3"> 🚶 Caminho enquanto penso<br>
+        <input type="radio" name="corporal" value="2"> 💪 Ajudo em algo prático<br>
+        <input type="radio" name="corporal" value="1"> 👀 Só observo<br>
+      </div>
+    </div>
+
+    <div class="question">
+      <label>7. Me sinto bem quando:</label>
+      <div class="options">
+        <input type="radio" name="naturalista" value="5"> 🌿 Tô perto da natureza<br>
+        <input type="radio" name="naturalista" value="4"> 🪴 Cuido de plantas ou bichos<br>
+        <input type="radio" name="naturalista" value="3"> ☀️ Observo o clima e os animais<br>
+        <input type="radio" name="naturalista" value="2"> 🚶 Caminho ao ar livre<br>
+        <input type="radio" name="naturalista" value="1"> 🏞️ Vejo fotos de lugares bonitos<br>
+      </div>
+    </div>
+
+    <div class="question">
+      <label>8. Quando vejo uma imagem ou desenho:</label>
+      <div class="options">
+        <input type="radio" name="espacial" value="5"> 🎨 Reparo em cores e detalhes<br>
+        <input type="radio" name="espacial" value="4"> ✏️ Tento desenhar algo parecido<br>
+        <input type="radio" name="espacial" value="3"> 👁️ Fico analisando o cenário<br>
+        <input type="radio" name="espacial" value="2"> 📸 Olho rápido e passo<br>
+        <input type="radio" name="espacial" value="1"> 😅 Nem ligo muito<br>
+      </div>
+    </div>
+
+    <div class="question">
+      <label>9. Quando tô estudando em grupo:</label>
+      <div class="options">
+        <input type="radio" name="interpessoal2" value="5"> 💬 Gosto de trocar ideias e ajudar<br>
+        <input type="radio" name="interpessoal2" value="4"> 👂 Curto ouvir várias opiniões<br>
+        <input type="radio" name="interpessoal2" value="3"> 🗂️ Tento organizar o pessoal<br>
+        <input type="radio" name="interpessoal2" value="2"> 🤫 Fico mais quieto<br>
+        <input type="radio" name="interpessoal2" value="1"> 🧘 Prefiro estudar sozinho<br>
+      </div>
+    </div>
+
+    <div class="question">
+      <label>10. Quando penso sobre meus planos e sonhos:</label>
+      <div class="options">
+        <input type="radio" name="intrapessoal2" value="5"> 🎯 Tenho tudo bem claro<br>
+        <input type="radio" name="intrapessoal2" value="4"> 📝 Faço planos e metas<br>
+        <input type="radio" name="intrapessoal2" value="3"> 🤔 Penso bastante mas ainda fico em dúvida<br>
+        <input type="radio" name="intrapessoal2" value="2"> 🔄 Mudo de ideia toda hora<br>
+        <input type="radio" name="intrapessoal2" value="1"> 💤 Nem penso muito nisso<br>
+      </div>
+    </div>
+
+    <button type="button" onclick="calcularResultado()">Ver Resultado</button>
+  </form>
+  <div id="resultado"></div>
+
+  <script>
+    function calcularResultado() {
+      const inteligencias = ['linguistica','logico','interpessoal','intrapessoal','musical','corporal','naturalista','espacial','interpessoal2','intrapessoal2'];
+      let resultados = {};
+      inteligencias.forEach(tipo => {
+        const selecionado = document.querySelector(`input[name='${tipo}']:checked`);
+        resultados[tipo] = selecionado ? parseInt(selecionado.value) : 0;
+      });
+
+      const grupos = {
+        linguistica: resultados.linguistica,
+        logico: resultados.logico,
+        interpessoal: (resultados.interpessoal + resultados.interpessoal2) / 2,
+        intrapessoal: (resultados.intrapessoal + resultados.intrapessoal2) / 2,
+        musical: resultados.musical,
+        corporal: resultados.corporal,
+        naturalista: resultados.naturalista,
+        espacial: resultados.espacial
+      };
+
+      let totalPerguntas = 10;
+      let totalMaximo = totalPerguntas * 5 / 8; // média ponderada das 8 inteligências
+      let porcentagens = {};
+      for (let tipo in grupos) {
+        porcentagens[tipo] = ((grupos[tipo] / 5) * 100).toFixed(1);
+      }
+
+      let maior = Object.entries(grupos).reduce((a,b) => a[1]>b[1]?a:b);
+      const nomes = {
+        linguistica: 'Linguística',
+        logico: 'Lógico-Matemática',
+        interpessoal: 'Interpessoal',
+        intrapessoal: 'Intrapessoal',
+        musical: 'Musical',
+        corporal: 'Corporal-Cinestésica',
+        naturalista: 'Naturalista',
+        espacial: 'Espacial'
+      };
+
+      let texto = `<strong>Sua principal inteligência é: ${nomes[maior[0]]}</strong>!<br><br>`;
+      texto += 'Aqui está como você se saiu em cada tipo:<br><ul>';
+      for (let tipo in porcentagens) {
+        texto += `<li>${nomes[tipo]}: ${porcentagens[tipo]}%</li>`;
+      }
+      texto += '</ul><p>💡 Cada pessoa tem um mix de inteligências. O legal é que todas podem ser desenvolvidas com o tempo!</p>';
+
+      document.getElementById('resultado').innerHTML = texto;
+    }
+  </script>
+</body>
+</html>
